@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{62B04783-BC9A-4255-A60C-4D8BBB2233D3}|Talkr.csproj|c:\\users\\surf\\documents\\github\\talkr\\talkr\\talkr\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62B04783-BC9A-4255-A60C-4D8BBB2233D3}|Talkr.csproj|solutionrelative:hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|c:\\users\\surf\\documents\\github\\talkr\\talkr\\talkr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|c:\\users\\surf\\documents\\github\\talkr\\talkr\\talkr\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|solutionrelative:hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,12 +23,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T15:53:05.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "ChatHub.cs",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Hubs\\ChatHub.cs",
               "RelativeDocumentMoniker": "Hubs\\ChatHub.cs",
               "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Hubs\\ChatHub.cs",
               "RelativeToolTip": "Hubs\\ChatHub.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T14:05:09.592Z",
               "EditorCaption": ""
