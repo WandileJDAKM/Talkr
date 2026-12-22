@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "tD0ZCUSUwF0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Talkr.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Surf\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.24.2-preview.1\\microsoft.visualstudio.azure.containers.tools.targets.1.24.2-preview.1.nupkg.sha512"
+  ],
+  "logs": []
+}
