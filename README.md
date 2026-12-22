@@ -13,3 +13,10 @@ Work in progress.
 - [ ] Message persistence
 - [ ] Message history on join
 - [ ] Docker deployment
+
+
+## Tech Decisions
+
+**Why SignalR over raw WebSocket?**
+
+SignalR negotiates transport automatically (WebSocket → SSE → long polling) and provides groups, reconnection, and typed hubs out of the box. Trade-off: .NET-centric; non-.NET clients need the SignalR client library.
