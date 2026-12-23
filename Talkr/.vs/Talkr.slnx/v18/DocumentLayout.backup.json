@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{62B04783-BC9A-4255-A60C-4D8BBB2233D3}|Talkr.csproj|c:\\users\\surf\\documents\\github\\talkr\\talkr\\talkr\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62B04783-BC9A-4255-A60C-4D8BBB2233D3}|Talkr.csproj|solutionrelative:hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|c:\\users\\surf\\documents\\github\\talkr\\talkr\\talkr\\wwwroot\\js\\chat.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|solutionrelative:wwwroot\\js\\chat.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|c:\\users\\surf\\documents\\github\\talkr\\talkr\\talkr\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|c:\\users\\surf\\documents\\github\\talkr\\talkr\\talkr\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|solutionrelative:hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|c:\\users\\surf\\documents\\github\\talkr\\talkr\\talkr\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8EBC62D-3B81-4EDE-34C2-06F7BF205161}|Talkr.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ChatHub.cs",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Hubs\\ChatHub.cs",
               "RelativeDocumentMoniker": "Hubs\\ChatHub.cs",
-              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Hubs\\ChatHub.cs",
-              "RelativeToolTip": "Hubs\\ChatHub.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Hubs\\ChatHub.cs*",
+              "RelativeToolTip": "Hubs\\ChatHub.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T14:05:09.592Z",
+              "WhenOpened": "2026-12-23T11:25:35.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-23T10:30:07.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "chat.js",
+              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\wwwroot\\js\\chat.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\chat.js",
+              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\wwwroot\\js\\chat.js*",
+              "RelativeToolTip": "wwwroot\\js\\chat.js*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-23T09:23:47.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Talkr\\Talkr\\Talkr\\Pages\\Index.cshtml*",
+              "RelativeToolTip": "Pages\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-23T09:20:29.835Z",
               "EditorCaption": ""
             }
           ]

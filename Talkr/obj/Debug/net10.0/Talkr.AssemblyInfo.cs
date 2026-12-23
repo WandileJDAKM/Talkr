@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Talkr")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f45cf86c651a8a1cdce59b7ec1956bd9e8e00538")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9828815e0677105ccaa8b86f6b95e64ebfd2518")]
 [assembly: System.Reflection.AssemblyProductAttribute("Talkr")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Talkr")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
